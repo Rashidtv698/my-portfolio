@@ -3,3 +3,23 @@
 
 .gesture-visual{position:absolute;right:7%;top:25%;font-size:130px;color:#61764c;line-height:1}.gesture-visual span{position:absolute;font-size:38px;right:15px;top:-20px}.forma-heading{font-size:38px;z-index:1}.echo-top{font-size:14px}.echo-text{font-size:36px}.art-map{background:#bac7be;color:#243b35}.map-grid{position:absolute;inset:-30%;background:linear-gradient(90deg,transparent 45%,#e4ece4 46% 53%,transparent 54%),linear-gradient(transparent 44%,#e4ece4 45% 54%,transparent 55%);background-size:90px 90px;transform:rotate(-22deg)}.map-path{position:absolute;left:45%;top:20%;width:28%;height:55%;border:5px solid #3e6958;border-left:0;border-bottom-right-radius:25px}.map-pin{position:absolute;background:#253d32;color:#e8f3dd;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;font-size:12px}.pin-one{left:44%;top:17%}.pin-two{left:44%;top:71%}.map-title{z-index:1;position:absolute;left:8%;top:22%;font-size:50px;line-height:1;letter-spacing:-2px}.map-title em{color:#3d654d}.map-title small{display:block;font-size:7px;letter-spacing:1px;margin-top:35px}.art-news{background:#bba18c}.newspaper{width:76%;height:83%;background:#f4ecdb;color:#3d352c;transform:rotate(-5deg);padding:25px;box-shadow:0 20px 40px #4b352033;transition:transform .6s}.project:hover .newspaper{transform:rotate(0)}.news-date{font-size:5px;letter-spacing:1px}.news-masthead{font-family:Georgia,serif;font-size:33px;letter-spacing:-1px;margin:15px 0 7px}.news-rule{border-top:3px double #655a47}.newspaper h4{font-family:Georgia,serif;font-weight:400;font-size:28px;margin:20px 0}.news-columns{display:flex;gap:10px}.news-columns span{height:55px;flex:1;background:repeating-linear-gradient(#736a573f 0 1px,transparent 1px 6px)}.project-meta>div{row-gap:8px}body:has(dialog[open]){overflow:hidden}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px}.hero-actions .pill{gap:25px}.resume-download{background:transparent;color:var(--text);border-color:#565d48}.resume-download:hover{color:#192010}.resume-view{display:inline-flex;gap:14px;align-items:center;color:var(--acid);font-size:13px;margin-top:6px;padding:10px 0}.resume-view small{font-size:9px;color:var(--muted)}@media(max-width:650px){.hero-actions{gap:8px}.hero-actions .pill{font-size:11px;padding:13px 15px;gap:12px}}
+
+
+/* PrivacyGuard project cover */
+.art-privacy{background:#b7c6b1;color:#233b32;justify-content:space-between;padding:35px 8%;isolation:isolate}
+.privacy-cover-copy{position:relative;z-index:1;display:flex;flex-direction:column;gap:20px}
+.privacy-kicker{font-size:9px;letter-spacing:2px}
+.privacy-cover-copy strong{font-size:clamp(38px,6.2vw,96px);line-height:.95;letter-spacing:-.055em;font-weight:500}
+.privacy-cover-copy em{color:#45664c}
+.privacy-subtitle{font-size:clamp(10px,1.1vw,14px);line-height:1.4}
+.privacy-illustration{width:42%;height:100%;position:relative;display:grid;place-items:center;transition:transform .6s ease}
+.project:hover .privacy-illustration{transform:rotate(-3deg) scale(1.04)}
+.privacy-paper{width:74%;max-width:300px;height:92%;background:#f3f3e7;box-shadow:12px 18px 40px #233b3230;padding:clamp(16px,3vw,35px);transform:rotate(-8deg);display:flex;flex-direction:column;gap:9px;justify-content:space-evenly}
+.privacy-paper-heading{font-family:Georgia,serif;font-size:clamp(14px,2.5vw,28px);letter-spacing:-.5px}
+.privacy-paper i{height:5px;flex-shrink:0;background:#bdc4b3;border-radius:3px}
+.privacy-paper i:nth-child(3n){width:80%}
+.privacy-paper i.privacy-highlight{background:#d2e496;height:12px}
+.privacy-shield{position:absolute;left:65%;bottom:8%;width:clamp(65px,11vw,150px);aspect-ratio:1/1.15;clip-path:polygon(50% 0,95% 15%,95% 54%,83% 78%,50% 100%,17% 78%,5% 54%,5% 15%);background:#325a45;display:grid;place-items:center;color:#e7f5be;font-size:clamp(32px,5vw,70px)}
+.art-privacy .cover-note{background:#283c31c9;color:#eff3df}
+#dialog-details .pill{margin-right:8px;gap:12px}
+@media(max-width:650px){.art-privacy{padding:22px 7%;height:320px}.privacy-cover-copy{width:57%;gap:14px}.privacy-cover-copy strong{font-size:clamp(32px,8vw,48px)}.privacy-illustration{width:43%;height:70%}.privacy-paper{width:94%;padding:15px;gap:5px}.privacy-shield{left:60%;bottom:-5%}.privacy-paper-heading{font-size:14px}.privacy-kicker{font-size:7px;letter-spacing:.8px}.art-privacy .open-circle{right:12px;bottom:12px}}

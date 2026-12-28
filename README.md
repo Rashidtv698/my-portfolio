@@ -1,6 +1,6 @@
 # Mohammed Rashid TV — Portfolio
 
-Responsive, buildless portfolio with five project showcases, category filters, case-study dialogs, an animated orbital sculpture, and reduced-motion support.
+Responsive, buildless portfolio with six project showcases, category filters, case-study dialogs, an animated orbital sculpture, and reduced-motion support.
 
 Run `node preview.cjs` and open http://127.0.0.1:4173. No dependencies or build step are required.
 
